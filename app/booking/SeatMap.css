@@ -1,0 +1,95 @@
+.seat-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 24px;
+}
+
+.seat-title {
+  font-size: 32px;
+  font-weight: bold;
+  color: #3a7afe;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.screen {
+  width: 100%;
+  text-align: center;
+  padding: 12px;
+  background: #d8d8d8;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.seat-map {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.seat-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.row-label {
+  width: 20px;
+  font-weight: bold;
+  color: #444;
+}
+
+.seat {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  font-size: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* 可選座位（灰色） */
+.available {
+  background: #e6e6e6;
+}
+
+/* 已被購買（紅色） */
+.booked {
+  background: #d9534f;
+  cursor: not-allowed;
+}
+
+/* 使用者選取（藍色） */
+.selected {
+  background: #4f8af4;
+  color: white;
+}
+
+/* 下一步按鈕 */
+.next-btn {
+  margin-top: 30px;
+  padding: 12px 20px;
+  font-size: 18px;
+  background: #3a7afe;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.seat-wrapper {
+  display: flex;
+  justify-content: center;   /* 水平置中 */
+  align-items: center;       /* 垂直置中（如果你要） */
+  width: 100%;
+}
+
+.seat-map {
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
